@@ -1,0 +1,24 @@
+LOGO SETUP
+==========
+
+The website already includes the Anime India Mumbai 2026 logo.
+
+Current logo file:
+public/images/anime-india-logo.png
+
+If you want to replace it with another logo:
+1. Open the project folder.
+2. Go to: public/images/
+3. Replace anime-india-logo.png with your new logo.
+4. Keep the exact filename: anime-india-logo.png
+5. Keep it as PNG/WebP/JPG if possible. PNG with a transparent background is recommended.
+6. Run the project again; no code changes are required.
+
+If you want to use a different filename:
+Open src/App.tsx and change:
+  src="/images/anime-india-logo.png"
+to your filename, for example:
+  src="/images/my-logo.png"
+
+Recommended logo size: around 1000-1600 px wide, transparent background.
+The CSS automatically scales it for desktop and mobile.
